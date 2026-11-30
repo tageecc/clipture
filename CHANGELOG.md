@@ -2,6 +2,18 @@
 
 Release binaries and complete notes are available on the [Releases page](https://github.com/tageecc/clipture/releases).
 
+## 1.2.14 — 2026-11-30
+
+- Fixed the release build selecting an outdated output directory. Version 1.2.13 packaged an old executable; this release rebuilds and delivers the clipboard freeze fixes.
+- Clipboard history reads now run on a serial background queue, keeping the interface responsive when Windows remote desktop delays returning clipboard data and allowing Clipture to serve clipboard requests from other apps.
+- Fixed readable clipboard content being skipped when an additional format fails, and canceled queries incorrectly clearing the history list.
+
+### 中文
+
+- 修正发布构建取错输出目录的问题；1.2.13 实际打包了旧程序，本次重新构建并交付防卡死修复。
+- 将剪贴板历史读取移到后台串行队列，避免 Windows 远程桌面延迟返回数据时卡住界面，以及阻塞依赖 Clipture 剪贴板数据的其他应用。
+- 修复附加格式读取失败时漏记正文，以及取消旧查询时误清空历史列表的问题。
+
 ## 1.2.12 — 2026-09-16
 
 - Added Copy to completed MP4 recordings. Paste into apps that accept video or file attachments without choosing a save location; copying after trimming uses the trimmed video.
