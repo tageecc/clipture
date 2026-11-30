@@ -2,6 +2,22 @@
 
 Release binaries and complete notes are available on the [Releases page](https://github.com/tageecc/clipture/releases).
 
+## 1.2.15 — 2026-11-30
+
+- Clipboard history now reads content in a separate process with a two-second deadline. A blocked read is terminated instead of only logging a timeout while waiting for the system.
+- Timed-out copies are skipped so subsequent copies can be recorded. Recovery never clears or rewrites the system clipboard.
+- File lists are requested only when the clipboard explicitly advertises files, avoiding unrelated format conversions.
+
+This release bounds Clipture's own reads. An unresponsive remote desktop clipboard provider can still delay direct pastes in other apps and requires recovery of the remote clipboard channel.
+
+### 中文
+
+- 剪贴板历史改用独立进程读取内容；超过 2 秒即终止本次读取，不再仅记录超时后继续等待系统返回。
+- 超时内容跳过保存，下一次复制可继续记录；恢复过程不会清空或改写系统剪贴板。
+- 仅在剪贴板明确包含文件时读取文件列表，避免触发无关格式转换。
+
+此版本限制 Clipture 自身的读取等待；如果远程桌面的剪贴板提供方不响应，其他应用直接粘贴时仍可能等待，需要恢复远程剪贴板通道。
+
 ## 1.2.14 — 2026-11-30
 
 - Fixed the release build selecting an outdated output directory. Version 1.2.13 packaged an old executable; this release rebuilds and delivers the clipboard freeze fixes.
