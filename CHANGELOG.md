@@ -2,6 +2,14 @@
 
 Release binaries and complete notes are available on the [Releases page](https://github.com/tageecc/clipture/releases).
 
+## 1.2.17 — 2026-12-10
+
+- Simplified shortcut settings to “Disable Shortcuts in These Apps” and removed repetitive explanations.
+
+### 中文
+
+- 精简快捷键设置文案，直接显示“在以下应用中禁用快捷键”，去掉重复说明。
+
 ## 1.2.16 — 2026-12-10
 
 - Added Shortcut Exclusions in Settings → Shortcuts. Select one or more applications directly without typing application names.
