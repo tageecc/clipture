@@ -2,6 +2,22 @@
 
 Release binaries and complete notes are available on the [Releases page](https://github.com/tageecc/clipture/releases).
 
+## 1.2.16 — 2026-12-10
+
+- Added Shortcut Exclusions in Settings → Shortcuts. Select one or more applications directly without typing application names.
+- Clipture releases all global shortcuts while an excluded app is in front, allowing Windows App, Screen Sharing, and virtual machines to receive the keys. Shortcuts return automatically when you switch to another app.
+- Excluded apps appear with their icons and names and can be removed individually. Changes take effect immediately and persist across restarts.
+
+Your remote desktop or virtual machine must also be configured to receive and forward shortcuts.
+
+### 中文
+
+- 新增“快捷键排除应用”：在设置 → 快捷键中直接选择应用，支持多选，无需输入应用名称。
+- 排除的应用在前台时，暂停并释放 Clipture 的所有全局快捷键，方便 Windows App、屏幕共享及虚拟机接收按键；切换到其他应用后自动恢复。
+- 排除列表显示应用图标和名称，可单独移除；设置保存后立即生效，并在重启后保留。
+
+远程电脑或虚拟机仍需自行配置接收和转发快捷键。
+
 ## 1.2.15 — 2026-11-30
 
 - Clipboard history now reads content in a separate process with a two-second deadline. A blocked read is terminated instead of only logging a timeout while waiting for the system.
